@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Set your production API base URL in Netlify site settings instead of here.
+  # VITE_API_BASE_URL = "https://your-backend.example.com"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
